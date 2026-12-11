@@ -324,7 +324,7 @@ class ICUCamera(VideoProcessorBase):
 st.set_page_config(
     page_title="Smart Entrance Monitoring",
     page_icon="",
-    layout="wide"
+    layout="centered"
 )
 
 st.title("Smart Entrance Monitoring")
