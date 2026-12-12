@@ -1,4 +1,4 @@
-# Face Mask Detection
+# CPIT-380 PROJECT (Face Mask Detection)
 
 A real-time system that detects faces from a webcam and classifies each one as **Mask** or **No Mask**.
 It uses OpenCV (SSD face detector) and a MobileNetV2 model trained with TensorFlow/Keras (transfer learning), with a Streamlit interface and security alerts.
